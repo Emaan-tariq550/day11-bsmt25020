@@ -1,0 +1,130 @@
+.sidebar {
+  min-width: 260px;
+  max-width: 260px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #1e1f20;
+  padding: 20px 12px;
+  transition: all 0.3s ease;
+}
+
+.sidebar.collapsed {
+  min-width: 70px;
+  max-width: 70px;
+}
+
+.sidebar .top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.sidebar .icon {
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  line-height: 1;
+}
+
+.sidebar .menu {
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.sidebar .menu:hover {
+  background-color: #2a2b2c;
+}
+
+.sidebar .new-chat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #2a2b2c;
+  border-radius: 24px;
+  padding: 10px 16px;
+  cursor: pointer;
+  width: fit-content;
+  font-size: 14px;
+  color: #e3e3e3;
+  transition: background 0.2s ease;
+}
+
+.sidebar .new-chat:hover {
+  background-color: #333537;
+}
+
+.sidebar .new-chat .icon {
+  width: auto;
+  height: auto;
+  font-size: 16px;
+}
+
+.sidebar .recent {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  animation: fadeIn 0.4s ease;
+  overflow-y: auto;
+  max-height: 55vh;
+}
+
+.sidebar .recent-title {
+  color: #9aa0a6;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 10px 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.sidebar .recent-entry {
+  display: flex;
+  align-items: center;
+  padding: 8px 10px;
+  gap: 10px;
+  border-radius: 18px;
+  color: #c4c7c5;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.sidebar .recent-entry p {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar .recent-entry:hover {
+  background-color: #2a2b2c;
+}
+
+.sidebar .recent-entry .icon {
+  width: 20px;
+  height: 20px;
+  font-size: 15px;
+}
+
+.sidebar .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-top: 1px solid #2a2b2c;
+  padding-top: 12px;
+}
+
+.sidebar .bottom-item {
+  font-size: 14px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
